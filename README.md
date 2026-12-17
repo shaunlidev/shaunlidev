@@ -1,6 +1,8 @@
 # Hi there, I’m Shaun Li 👋
 
-I’m based in Melbourne. I’ve spent 5+ years building software, and I now work on **product growth for B2B SaaS**.
+I’ve spent 5+ years building software, and I now work on **product growth for B2B SaaS**.
+
+I’m based in **Sydney** and currently travelling through Asia. I’m looking for my next role in **Hong Kong or Singapore**.
 
 I used to be the engineer Sales brought into demos. **These days, I help decide who to invite.**
 
