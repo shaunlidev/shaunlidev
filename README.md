@@ -1,20 +1,24 @@
 # Hi, I’m Shaun Li
 
-I’m a **Product Engineer (Growth) at APIDOG** with over five years in software engineering. I work on how developers get started with a tool and how teams decide to buy it.
+I’m a **Product Engineer (Growth) at APIDOG** with over five years in software engineering. I work on two decisions that often belong to different people. A developer decides whether to come back. An engineering lead decides whether to switch tools.
 
-**One developer tries an API tool. What would make the whole team switch?**
+[Portfolio](https://shaunli.dev) · [Résumé](https://shaunli.dev/resume) · [LinkedIn](https://www.linkedin.com/in/shaun-li-dev)
 
-At APIDOG, I proposed reaching out to engineering leads directly. I worked with Sales to choose which teams to contact and built the follow-up workflow all three reps adopted.
+## Two questions from my work at APIDOG
 
-I also helped run an A/B test on when to ask developers to import or generate an API spec. The group that saw the prompt earlier had a higher 24-hour return rate. The next question is whether a teammate uses that spec too.
+**[When should we ask developers for an API spec?](https://shaunli.dev/work/apidog-product-growth-loop)**
+
+Sometimes a developer sends one request, gets the answer and leaves. I helped run an A/B test on when to introduce a shared API spec. Developers who saw the prompt earlier had a higher 24-hour return rate.
+
+**[Who chooses the tool for the team?](https://shaunli.dev/work/apidog-lifecycle-growth)**
+
+I proposed reaching engineering leads directly and worked with Sales to choose which teams to contact. I built the follow-up workflow all three reps adopted. Our CRM showed about 4–6 outbound calls booked per week.
 
 ## Projects you can try
 
-- [Simple Coding Agent](https://github.com/shaunlidev/simple-coding-agent) runs a coding agent in your terminal. The CLI and interactive interface share the same TypeScript agent loop.
+- [Simple Coding Agent](https://github.com/shaunlidev/simple-coding-agent) runs in your terminal. The CLI and interactive interface share the same TypeScript agent loop.
 - [slpack](https://github.com/shaunlidev/slpack) sets up frontend projects from local or remote templates.
 
 ## From medicine to software
 
-I studied clinical medicine in China before moving to Australia to study IT. My portfolio tells the story in eight illustrated chapters, with a nod to my favorite manga, *JoJo’s Bizarre Adventure*.
-
-[Connect on LinkedIn](https://www.linkedin.com/in/shaun-li-dev)
+I studied clinical medicine in China before moving to Australia to study IT. I told [that story in eight illustrated chapters](https://shaunli.dev/about), with a nod to my favorite manga, *JoJo’s Bizarre Adventure*.
