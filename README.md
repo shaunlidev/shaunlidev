@@ -1,52 +1,20 @@
-# Hi there, I'm Shaun Li 👋  
-### 🧠 AI Full-Stack Product Engineer | Builder of Scalable Systems | Tech Strategist
+# Hi, I’m Shaun Li
 
-As an **AI-focused full-stack engineer**, I specialize in building **0-to-1 SaaS platforms**, architecting scalable systems, and delivering **AI-native products** from idea to production. I work at the intersection of **product**, **engineering**, and **machine learning**, leading cross-functional execution in fast-paced startup environments.
+I’m a **Product Engineer (Growth) at APIDOG** with over five years in software engineering. I work on how developers get started with a tool and how teams decide to buy it.
 
----
+**One developer tries an API tool. What would make the whole team switch?**
 
-### 🚀 What I Do
+At APIDOG, I proposed reaching out to engineering leads directly. I worked with Sales to choose which teams to contact and built the follow-up workflow all three reps adopted.
 
-- **AI Engineering**  
-  - LLM-integrated workflows, RAG pipelines, multi-agent systems (ReAct, AutoGen)  
-  - Prompt engineering, retrieval tuning, and AI interface design  
+I also helped run an A/B test on when to ask developers to import or generate an API spec. The group that saw the prompt earlier had a higher 24-hour return rate. The next question is whether a teammate uses that spec too.
 
-- **Full-Stack Systems**  
-  - `React`, `Next.js`, `Tailwind`, `TypeScript`, `Node.js`, `Fastify`, `PostgreSQL`, `Prisma`  
-  - Architecting resilient APIs, BFF layers, and scalable frontend infra  
+## Projects you can try
 
-- **Cloud & DevOps**  
-  - `GCP`, `AWS`, `Vercel`, `Docker`, `GitHub Actions`, `Terraform`  
-  - Cloud-native, production-grade deployments with CI/CD  
+- [Simple Coding Agent](https://github.com/shaunlidev/simple-coding-agent) runs a coding agent in your terminal. The CLI and interactive interface share the same TypeScript agent loop.
+- [slpack](https://github.com/shaunlidev/slpack) sets up frontend projects from local or remote templates.
 
-- **Data Infrastructure**  
-  - `BigQuery`, `Kafka`, `Airbyte`, `dbt`, `Amplitude`  
-  - ELT pipelines, event tracking, and product analytics  
+## From medicine to software
 
----
+I studied clinical medicine in China before moving to Australia to study IT. My portfolio tells the story in eight illustrated chapters, with a nod to my favorite manga, *JoJo’s Bizarre Adventure*.
 
-### 💼 Recent Work
-
-- **Head of Product @ Ground AI**  
-  Leading the build of an AI-powered outbound platform with LLM agents and smart CRM.  
-  Architected the core system from 0 → MVP → scalable foundation.
-
-- **Previously**  
-  Shipped enterprise-grade analytics & AI products at GumGum (E-round, US) and SafetyCulture (D-round, AU).  
-  Delivered mission-critical systems used by global teams and top-tier clients.
-
----
-
-### 🔍 I Care About  
-Clean architecture · AI x product · Real-world impact · Speed with quality · Mentorship · Great documentation  
-
----
-
-### 🌏 Fun Fact  
-I transitioned into tech after a non-traditional start and bring a systems-thinking mindset to everything I build. I'm driven by curiosity, clarity, and the desire to ship things that matter.
-
----
-
-### 📫 Let's Connect!  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/shaun-li-dev)
-
+[Connect on LinkedIn](https://www.linkedin.com/in/shaun-li-dev)
