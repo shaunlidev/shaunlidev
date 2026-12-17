@@ -1,24 +1,17 @@
-# Hi, I’m Shaun Li
+# Hi there, I’m Shaun Li 👋
 
-I’m a **Product Engineer (Growth) at APIDOG** with over five years in software engineering. I work on two decisions that often belong to different people. A developer decides whether to come back. An engineering lead decides whether to switch tools.
+I’m a **Product Engineer (Growth) at APIDOG** based in Melbourne.
+
+At SafetyCulture, I was the engineer Sales brought into demos. I’d show customers who could edit a training course and what happened to the old version when someone published an update.
+
+These days, **I help decide who to invite to the demo.**
+
+In between, I was the only engineer at GroundAI. Our team could run outreach campaigns for about three or four clients at a time. I [built Gro](https://shaunli.dev/work/groundai-zero-to-one) so clients could run campaigns themselves. Their sales reps could share a workspace without sharing a login.
+
+Then I joined APIDOG and became a user of my own software. I [proposed reaching engineering leads directly](https://shaunli.dev/work/apidog-lifecycle-growth). Sales and I picked the teams to contact and used Gro to reach them. I built the follow-up workflow all three reps adopted.
+
+I also helped test [what brings developers back after their first API request](https://shaunli.dev/work/apidog-product-growth-loop).
 
 [Portfolio](https://shaunli.dev) · [Résumé](https://shaunli.dev/resume) · [LinkedIn](https://www.linkedin.com/in/shaun-li-dev)
 
-## Two questions from my work at APIDOG
-
-**[When should we ask developers for an API spec?](https://shaunli.dev/work/apidog-product-growth-loop)**
-
-Sometimes a developer sends one request, gets the answer and leaves. I helped run an A/B test on when to introduce a shared API spec. Developers who saw the prompt earlier had a higher 24-hour return rate.
-
-**[Who chooses the tool for the team?](https://shaunli.dev/work/apidog-lifecycle-growth)**
-
-I proposed reaching engineering leads directly and worked with Sales to choose which teams to contact. I built the follow-up workflow all three reps adopted. Our CRM showed about 4–6 outbound calls booked per week.
-
-## Projects you can try
-
-- [Simple Coding Agent](https://github.com/shaunlidev/simple-coding-agent) runs in your terminal. The CLI and interactive interface share the same TypeScript agent loop.
-- [slpack](https://github.com/shaunlidev/slpack) sets up frontend projects from local or remote templates.
-
-## From medicine to software
-
-I studied clinical medicine in China before moving to Australia to study IT. I told [that story in eight illustrated chapters](https://shaunli.dev/about), with a nod to my favorite manga, *JoJo’s Bizarre Adventure*.
+*If you’re a JoJo fan, [flip the card on my About page](https://shaunli.dev/about) to see what my Stand can do.*
